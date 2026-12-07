@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A student-built CNN that classifies photos of cats and dogs.">
+  <title>Cat or Dog Classification</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Cat or Dog Classification</h1>
+    <form id="upload-form" enctype="multipart/form-data">
+      <label for="image">Upload a cat or dog image:</label>
+      <input id="image" name="image" type="file" accept="image/jpeg,image/png,image/webp" required>
+      <p class="help">JPEG, PNG or WebP. Under 5 MB.</p>
+      <button id="classify" type="submit" {% if not model_ready %}disabled{% endif %}>Classify photo</button>
+    </form>
+    <p id="result" role="status" aria-live="polite" data-state="idle">{% if not model_ready %}Model not installed yet.{% endif %}</p>
+  </main>
+</body>
+</html>

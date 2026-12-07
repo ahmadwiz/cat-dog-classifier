@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.test-artifacts/
+data/
+model/*
+!model/.gitkeep
+training-output/
+*.zip
+.env
+*.log
