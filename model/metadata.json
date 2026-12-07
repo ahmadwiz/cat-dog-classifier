@@ -1,0 +1,20 @@
+{
+  "class_names": [
+    "cat",
+    "dog"
+  ],
+  "class_mapping": {
+    "0": "cat",
+    "1": "dog"
+  },
+  "image_size": [
+    256,
+    256
+  ],
+  "preprocessing": "rgb_bilinear_raw_0_255_rescaling_in_model",
+  "threshold": 0.5,
+  "tensorflow_version": "2.22.0",
+  "keras_version": "3.16.0",
+  "model_sha256": "885f11eb6a99b890d7b5c5a5537b2a86e6351c9b480941c897ce9959861cc980",
+  "test_accuracy": 0.7857999801635742
+}
